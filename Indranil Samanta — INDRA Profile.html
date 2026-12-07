@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Indranil Samanta — INDRA Profile</title>
+<style>
+:root{color-scheme:dark;--bg:#05070f;--card:rgba(255,255,255,.05);--bd:rgba(130,150,255,.22);--tx:#e8ecff;--mu:#9aa4cf;--a:#4f8cff;--b:#9b5cff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 600px at 20% -10%,#14204a 0,transparent 60%),radial-gradient(900px 500px at 100% 0,#2a1250 0,transparent 55%),var(--bg);color:var(--tx);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;line-height:1.55}
+#fx{position:fixed;inset:0;z-index:0;pointer-events:none}
+.wrap{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:20px 18px 60px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:6px 0 26px}
+.logo{font-weight:800;letter-spacing:.18em;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.status{font-size:.8rem;color:var(--mu);display:flex;align-items:center;gap:8px}
+.dot{width:8px;height:8px;border-radius:50%;background:#35e0a1;box-shadow:0 0 10px #35e0a1}
+.glass{background:var(--card);border:1px solid var(--bd);border-radius:22px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.hero{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;padding:34px}
+.ph{width:190px;height:190px;border-radius:50%;padding:4px;background:conic-gradient(from 0deg,var(--a),var(--b),var(--a));animation:spin 14s linear infinite;box-shadow:0 0 40px rgba(110,100,255,.35)}
+.ph>div{width:100%;height:100%;border-radius:50%;background:#0b1024;display:grid;place-items:center;overflow:hidden;animation:spin 14s linear infinite reverse}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph span{font-size:3.4rem;font-weight:800;color:var(--mu)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero h1{margin:0;font-size:clamp(2rem,5vw,3.2rem);line-height:1.1}
+.nick{color:var(--a);font-weight:600;margin:6px 0 4px}
+.goal{color:var(--mu);margin:0 0 20px}
+.goal b{color:var(--tx)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:600;padding:12px 20px;border-radius:14px;color:#fff;text-decoration:none;background:linear-gradient(90deg,var(--a),var(--b));transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(95,110,255,.45)}
+.btn.ghost{background:transparent;border:1px solid var(--bd);color:var(--tx)}
+.soc{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.soc a,.soc span{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;border:1px solid var(--bd);background:var(--card);color:var(--tx);transition:.2s}
+.soc a:hover{border-color:var(--a);color:var(--a);transform:translateY(-3px)}
+.soc span{opacity:.3;cursor:not-allowed}
+svg{width:22px;height:22px;fill:currentColor}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.card{padding:26px}
+h2{margin:0 0 16px;font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;color:var(--a)}
+.edu h3{margin:0;font-size:1.2rem}
+.edu p{margin:4px 0;color:var(--mu)}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tag{padding:8px 16px;border-radius:999px;border:1px solid var(--bd);background:rgba(120,110,255,.12);font-size:.92rem}
+footer{text-align:center;color:var(--mu);font-size:.8rem;margin-top:34px}
+.panel{position:fixed;inset:0;z-index:20;display:none;background:rgba(3,5,12,.7);backdrop-filter:blur(6px)}
+.panel.on{display:block}
+.sheet{position:absolute;right:0;top:0;bottom:0;width:min(460px,100%);background:#0a1029;border-left:1px solid var(--bd);overflow-y:auto;padding:calc(22px + env(safe-area-inset-top,0px)) 22px calc(30px + env(safe-area-inset-bottom,0px))}
+[hidden]{display:none!important}.gate{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(380px,92%);background:#0a1029;border:1px solid var(--bd);border-radius:20px;padding:24px}.sheet h3{margin:0 0 4px}
+.sheet small{color:var(--mu)}
+label{display:block;margin:14px 0 6px;font-size:.82rem;color:var(--mu)}
+input,textarea{width:100%;padding:11px 13px;border-radius:12px;border:1px solid var(--bd);background:rgba(255,255,255,.05);color:var(--tx);font:inherit}
+input:focus,textarea:focus,.btn:focus-visible,a:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.err{color:#ff7b8a;font-size:.78rem;min-height:1em;margin-top:4px}
+.msg{margin-top:14px;font-size:.88rem;color:#35e0a1;min-height:1.2em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center;justify-items:center;padding:26px 20px}.row,.soc{justify-content:center}.grid{grid-template-columns:1fr}.ph{width:160px;height:160px}.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.ph,.ph>div{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="wrap">
+  <nav><div class="logo">INDRA</div><div class="status"><i class="dot"></i>Available</div></nav>
+
+  <section class="glass hero">
+    <div class="ph"><div id="photo"></div></div>
+    <div>
+      <h1 id="name"></h1>
+      <div class="nick" id="nick"></div>
+      <p class="goal">Aspiring <b id="goal"></b></p>
+      <div class="row">
+        <a class="btn" id="mail" href="#">✉ Contact via Gmail</a>
+        <button class="btn ghost" id="edit" type="button" hidden>⚙ Edit Profile</button>
+      </div>
+      <div class="soc" id="soc"></div>
+    </div>
+  </section>
+
+  <div class="grid">
+    <section class="glass card edu">
+      <h2>Education</h2>
+      <h3 id="college"></h3>
+      <p id="degree"></p>
+      <p id="grad"></p>
+    </section>
+    <section class="glass card">
+      <h2>Skills</h2>
+      <div class="tags" id="skills"></div>
+    </section>
+  </div>
+  <footer id="foot"></footer>
+</div>
+
+<div class="panel" id="panel" role="dialog" aria-modal="true" aria-label="Profile dashboard">
+  <div class="sheet">
+    <h3>Profile Dashboard</h3>
+    <small>Changes are saved in this browser only (LocalStorage).</small>
+    <label for="f_photo">Profile photo</label>
+    <input id="f_photo" type="file" accept="image/*">
+    <div class="row" style="margin-top:8px"><button class="btn ghost" id="rmPhoto" type="button" style="padding:8px 14px">Remove photo</button></div>
+    <div class="err" id="e_photo"></div>
+    <div class="two">
+      <div><label for="f_name">Full name</label><input id="f_name" maxlength="80"></div>
+      <div><label for="f_nick">Nickname</label><input id="f_nick" maxlength="40"></div>
+    </div>
+    <label for="f_email">Gmail</label><input id="f_email" type="email" maxlength="120"><div class="err" id="e_email"></div>
+    <label for="f_goal">Career goal</label><input id="f_goal" maxlength="80">
+    <label for="f_college">College</label><input id="f_college" maxlength="120">
+    <div class="two">
+      <div><label for="f_degree">Degree</label><input id="f_degree" maxlength="40"></div>
+      <div><label for="f_branch">Branch</label><input id="f_branch" maxlength="80"></div>
+    </div>
+    <label for="f_grad">Graduation year</label><input id="f_grad" inputmode="numeric" maxlength="4"><div class="err" id="e_grad"></div>
+    <label for="f_skills">Skills (comma separated)</label><textarea id="f_skills" rows="2" maxlength="400"></textarea>
+    <label for="f_github">GitHub URL</label><input id="f_github" type="url" placeholder="https://github.com/…"><div class="err" id="e_github"></div>
+    <label for="f_linkedin">LinkedIn URL</label><input id="f_linkedin" type="url" placeholder="https://www.linkedin.com/in/…"><div class="err" id="e_linkedin"></div>
+    <label for="f_instagram">Instagram URL</label><input id="f_instagram" type="url" placeholder="https://www.instagram.com/…"><div class="err" id="e_instagram"></div>
+    <label for="f_youtube">YouTube URL</label><input id="f_youtube" type="url" placeholder="https://www.youtube.com/@…"><div class="err" id="e_youtube"></div>
+    <label for="f_website">Personal website URL</label><input id="f_website" type="url" placeholder="https://…"><div class="err" id="e_website"></div>
+    <div class="row" style="margin-top:22px">
+      <button class="btn" id="save" type="button">Save</button>
+      <button class="btn ghost" id="close" type="button">Close</button>
+      <button class="btn ghost" id="reset" type="button">Reset</button>
+      <button class="btn ghost" id="export" type="button">Export data</button>
+      <button class="btn ghost" id="lock" type="button">Lock editing</button>
+    </div>
+    <div class="row" id="confirm" style="display:none;margin-top:12px"><span style="font-size:.88rem">Reset everything to defaults?</span><button class="btn ghost" id="yes" type="button" style="padding:8px 14px">Yes, reset</button><button class="btn ghost" id="no" type="button" style="padding:8px 14px">Cancel</button></div>
+    <div class="msg" id="msg" role="status"></div>
+    <textarea id="exp" rows="8" readonly hidden aria-label="Exported profile data" style="margin-top:10px;font-size:.75rem"></textarea>
+  </div>
+</div>
+
+<div class="panel" id="gate" role="dialog" aria-modal="true" aria-label="Owner access">
+  <div class="gate">
+    <h3 id="gt" style="margin:0 0 4px">Owner access</h3>
+    <small id="gs" style="color:var(--mu)"></small>
+    <label for="gp">Passcode</label><input id="gp" type="password" autocomplete="off" maxlength="64">
+    <div class="err" id="ge" role="alert"></div>
+    <div class="row" style="margin-top:14px"><button class="btn" id="gok" type="button">Unlock</button><button class="btn ghost" id="gx" type="button">Cancel</button></div>
+  </div>
+</div>
+<script>
+(function(){
+var KEY="indra_profile_v1";
+var DEF={name:"Indranil Samanta",nick:"indra",email:"indranilsamanta583@gmail.com",goal:"AI Engineer",college:"Haldia Institute of Technology",degree:"B.Tech",branch:"Computer Science & Engineering",grad:"2029",skills:["Java","Python","HTML","CSS","JavaScript"],github:"https://github.com/indranil5830",linkedin:"",instagram:"",website:"",youtube:"",photo:""};
+var $=function(i){return document.getElementById(i)};
+var P;
+function load(){var d=JSON.parse(JSON.stringify(DEF));try{var s=localStorage.getItem(KEY);if(s){var o=JSON.parse(s);for(var k in d){if(o&&o[k]!==undefined)d[k]=o[k]}}}catch(e){}return d}
+var storeOK=true;
+function store(){try{localStorage.setItem(KEY,JSON.stringify(P));return true}catch(e){return false}}
+var ICONS={
+github:'<svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>',
+linkedin:'<svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.5H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.82-2.05 3.75-2.05 4 0 4.74 2.63 4.74 6.05v5.9h-4v-5.23c0-1.25-.02-2.86-1.74-2.86-1.75 0-2.02 1.36-2.02 2.77v5.32h-4z"/></svg>',
+instagram:'<svg viewBox="0 0 24 24"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>',
+website:'<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 9h-3.1a15 15 0 0 0-1.3-5.2A8 8 0 0 1 18.9 11zM12 4.1c.8 1 1.6 3 1.8 6.9h-3.6c.2-3.9 1-5.9 1.8-6.9zM9.5 5.8A15 15 0 0 0 8.2 11H5.1a8 8 0 0 1 4.4-5.2zM5.1 13h3.1c.1 1.9.5 3.7 1.3 5.2A8 8 0 0 1 5.1 13zm5.1 0h3.6c-.2 3.9-1 5.9-1.8 6.9-.8-1-1.6-3-1.8-6.9zm4.3 5.2c.8-1.5 1.2-3.3 1.3-5.2h3.1a8 8 0 0 1-4.4 5.2z"/></svg>',
+youtube:'<svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z"/></svg>',
+mail:'<svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.5 7v.1L12 13l7.5-5.9V7zM4 18h16V9.6l-8 6.2-8-6.2z"/></svg>'};
+var LABEL={github:"GitHub",linkedin:"LinkedIn",instagram:"Instagram",website:"Personal website",youtube:"YouTube",mail:"Email"};
+function okUrl(u){try{var x=new URL(u);return x.protocol==="https:"||x.protocol==="http:"}catch(e){return false}}
+function okMail(e){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)}
+function render(){
+  $("name").textContent=P.name;
+  $("nick").textContent=P.nick?"@"+P.nick:"";
+  $("goal").textContent=P.goal;
+  $("college").textContent=P.college;
+  $("degree").textContent=[P.degree,P.branch].filter(Boolean).join(" — ");
+  $("grad").textContent=P.grad?"Graduation year: "+P.grad:"";
+  document.title=P.name+" — INDRA Profile";
+  $("foot").textContent="© "+new Date().getFullYear()+" "+P.name+" · INDRA Profile";
+  var m=$("mail");
+  if(okMail(P.email)){m.href="mailto:"+P.email;m.removeAttribute("aria-disabled")}else{m.removeAttribute("href")}
+  var ph=$("photo");ph.textContent="";
+  if(P.photo){var im=document.createElement("img");im.src=P.photo;im.alt="Profile photo of "+P.name;ph.appendChild(im)}
+  else{var s=document.createElement("span");s.textContent=(P.name||"I").trim().charAt(0).toUpperCase();s.setAttribute("aria-label","No profile photo uploaded");ph.appendChild(s)}
+  var t=$("skills");t.textContent="";
+  P.skills.forEach(function(k){var d=document.createElement("span");d.className="tag";d.textContent=k;t.appendChild(d)});
+  var soc=$("soc");soc.textContent="";
+  [["mail",okMail(P.email)?"mailto:"+P.email:""],["github",P.github],["linkedin",P.linkedin],["instagram",P.instagram],["youtube",P.youtube],["website",P.website]].forEach(function(p){
+    var has=!!p[1],el=document.createElement(has?"a":"span");
+    el.innerHTML=ICONS[p[0]];
+    if(has){el.href=p[1];el.setAttribute("aria-label",LABEL[p[0]]);el.title=LABEL[p[0]];if(p[0]!=="mail"){el.target="_blank";el.rel="noopener noreferrer"}}
+    else{el.title=LABEL[p[0]]+" — add your URL in Edit Profile";el.setAttribute("aria-label",LABEL[p[0]]+" not set")}
+    soc.appendChild(el)
+  });
+}
+function fill(){
+  ["name","nick","email","goal","college","degree","branch","grad","github","linkedin","instagram","youtube","website"].forEach(function(k){$("f_"+k).value=P[k]||""});
+  $("f_skills").value=P.skills.join(", ");
+  ["photo","email","grad","github","linkedin","instagram","youtube","website"].forEach(function(k){$("e_"+k).textContent=""});
+}
+function open(){fill();$("msg").textContent="";$("confirm").style.display="none";$("panel").classList.add("on");$("f_name").focus()}
+function close(){$("panel").classList.remove("on");$("edit").focus()}
+function save(){
+  var bad=false,N={};
+  function err(k,t){$("e_"+k).textContent=t;bad=true}
+  ["email","grad","github","linkedin","instagram","youtube","website"].forEach(function(k){$("e_"+k).textContent=""});
+  N.name=$("f_name").value.trim();if(!N.name){$("f_name").focus();$("msg").style.color="#ff7b8a";$("msg").textContent="Name cannot be empty.";return}
+  N.email=$("f_email").value.trim();if(N.email&&!okMail(N.email))err("email","Enter a valid email address.");
+  N.grad=$("f_grad").value.trim();if(N.grad&&!/^(19|20)\d{2}$/.test(N.grad))err("grad","Enter a 4-digit year.");
+  ["github","linkedin","instagram","youtube","website"].forEach(function(k){var v=$("f_"+k).value.trim();if(v&&!okUrl(v))err(k,"Enter a full URL starting with https://");N[k]=v});
+  if(bad){$("msg").style.color="#ff7b8a";$("msg").textContent="Please fix the highlighted fields.";return}
+  N.nick=$("f_nick").value.trim().replace(/^@/,"");N.goal=$("f_goal").value.trim();N.college=$("f_college").value.trim();N.degree=$("f_degree").value.trim();N.branch=$("f_branch").value.trim();
+  N.skills=$("f_skills").value.split(",").map(function(s){return s.trim()}).filter(Boolean);
+  N.photo=P.photo;
+  var old=P;P=N;
+  if(store()){render();$("msg").style.color="#35e0a1";$("msg").textContent="Saved ✓"}
+  else{P=old;$("msg").style.color="#ff7b8a";$("msg").textContent="Could not save: browser storage is unavailable or full."}
+}
+function photo(file){
+  var e=$("e_photo");e.textContent="";
+  if(!file)return;
+  if(!/^image\//.test(file.type)){e.textContent="Please choose an image file.";return}
+  if(file.size>10*1024*1024){e.textContent="Image is over 10 MB.";return}
+  var r=new FileReader();
+  r.onerror=function(){e.textContent="Could not read the image."};
+  r.onload=function(){
+    var im=new Image();
+    im.onerror=function(){e.textContent="That image could not be opened."};
+    im.onload=function(){
+      var S=480,c=document.createElement("canvas");c.width=c.height=S;
+      var s=Math.min(im.width,im.height),x=(im.width-s)/2,y=(im.height-s)/2;
+      c.getContext("2d").drawImage(im,x,y,s,s,0,0,S,S);
+      var old=P.photo;P.photo=c.toDataURL("image/jpeg",.85);
+      if(store()){render();$("msg").style.color="#35e0a1";$("msg").textContent="Photo saved ✓"}
+      else{P.photo=old;e.textContent="Storage is full or unavailable; photo not saved."}
+    };
+    im.src=r.result;
+  };
+  r.readAsDataURL(file);
+}
+// Particles
+function fx(){
+  var c=$("fx"),g=c.getContext("2d"),W,H,pts=[],still=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function size(){W=c.width=innerWidth;H=c.height=innerHeight;var n=Math.min(70,Math.floor(W*H/22000));pts=[];for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25})}
+  function draw(){
+    g.clearRect(0,0,W,H);
+    for(var i=0;i<pts.length;i++){var p=pts[i];if(!still){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+      g.fillStyle="rgba(140,160,255,.7)";g.beginPath();g.arc(p.x,p.y,1.4,0,6.3);g.fill();
+      for(var j=i+1;j<pts.length;j++){var q=pts[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<120){g.strokeStyle="rgba(120,130,255,"+(.18*(1-d/120))+")";g.beginPath();g.moveTo(p.x,p.y);g.lineTo(q.x,q.y);g.stroke()}}}
+    if(!still)requestAnimationFrame(draw)
+  }
+  size();draw();addEventListener("resize",function(){size();if(still)draw()});
+}
+P=load();render();fx();
+var AK="indra_owner_hash",SK="indra_owner_session";
+function gst(s,k){try{return s.getItem(k)}catch(e){return null}}
+function sst(s,k,v){try{if(v===null)s.removeItem(k);else s.setItem(k,v)}catch(e){}}
+function sha(t){if(!(window.crypto&&crypto.subtle))return Promise.reject(new Error("nocrypto"));return crypto.subtle.digest("SHA-256",new TextEncoder().encode("indra:"+t)).then(function(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return ("0"+x.toString(16)).slice(-2)}).join("")})}
+function owner(on){$("edit").hidden=!on}
+function gateOpen(){var has=!!gst(localStorage,AK);$("gs").textContent=has?"Enter your owner passcode to edit this profile.":"Create an owner passcode (at least 6 characters) for this browser.";$("gok").textContent=has?"Unlock":"Set passcode";$("gp").value="";$("ge").textContent="";$("gate").classList.add("on");$("gp").focus()}
+function gateClose(){$("gate").classList.remove("on");if(location.hash==="#owner")history.replaceState(null,"",location.pathname+location.search)}
+function gateGo(){
+  var v=$("gp").value,has=gst(localStorage,AK);
+  if(!has&&v.length<6){$("ge").textContent="Use at least 6 characters.";return}
+  sha(v).then(function(h){
+    if(!has){sst(localStorage,AK,h);has=h;if(gst(localStorage,AK)!==h){$("ge").textContent="Browser storage is unavailable.";return}}
+    if(h!==has){$("ge").textContent="Incorrect passcode.";return}
+    sst(sessionStorage,SK,"1");owner(true);gateClose();
+  }).catch(function(){$("ge").textContent="Secure passcode check is not supported in this browser."});
+}
+function checkHash(){if(location.hash==="#owner"&&gst(sessionStorage,SK)!=="1")gateOpen()}
+owner(gst(sessionStorage,SK)==="1");
+$("gok").onclick=gateGo;$("gx").onclick=gateClose;
+$("gp").addEventListener("keydown",function(e){if(e.key==="Enter")gateGo();if(e.key==="Escape")gateClose()});
+addEventListener("hashchange",checkHash);checkHash();
+$("lock").onclick=function(){sst(sessionStorage,SK,null);owner(false);$("panel").classList.remove("on")};
+$("export").onclick=function(){var t=$("exp");t.value=JSON.stringify(P,null,2);t.hidden=false;t.focus();t.select();$("msg").style.color="#35e0a1";$("msg").textContent="Copy this data to keep or share it."};
+$("edit").onclick=open;$("close").onclick=close;$("save").onclick=save;
+$("f_photo").onchange=function(){photo(this.files[0]);this.value=""};
+$("rmPhoto").onclick=function(){var o=P.photo;P.photo="";if(store()){render();$("msg").style.color="#35e0a1";$("msg").textContent="Photo removed"}else{P.photo=o}};
+$("reset").onclick=function(){$("confirm").style.display="flex"};
+$("no").onclick=function(){$("confirm").style.display="none"};
+$("yes").onclick=function(){try{localStorage.removeItem(KEY)}catch(e){}P=load();render();fill();$("confirm").style.display="none";$("msg").style.color="#35e0a1";$("msg").textContent="Reset to defaults"};
+$("panel").addEventListener("mousedown",function(e){if(e.target===this)close()});
+addEventListener("keydown",function(e){if(e.key==="Escape"&&$("panel").classList.contains("on"))close()});
+})();
+</script>
+</body>
+</html>
